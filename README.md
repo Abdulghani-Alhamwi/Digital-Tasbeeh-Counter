@@ -1,4 +1,4 @@
-# Simple Tasbeeh Counter
+# Digital Tasbeeh Counter
 
 ![C#](https://img.shields.io/badge/Language-C%23-blue)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.7.2-blue)
