@@ -6,7 +6,7 @@
 
 Simple Tasbeeh counter using C#, WinForms and .NET Framework 4.7.2
 
-Features  
+## Features :
 - 🔢 Digital Tasbeeh counter with automatic counting  
 - ⏱️ Timer runs until Tasbeeh ends  
 - 💡 Desktop notifications when the Tasbeeh session ends
