@@ -1,0 +1,12 @@
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\bin\Debug\Simple Islamic Project.exe.config
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\bin\Debug\Simple Islamic Project.exe
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\bin\Debug\Simple Islamic Project.pdb
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\bin\Debug\Guna.UI2.dll
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Digital Tasbeeh counter.csproj.AssemblyReference.cache
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Simple_Islamic_Project.frmMainScreen.resources
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Simple_Islamic_Project.Properties.Resources.resources
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Digital Tasbeeh counter.csproj.GenerateResource.cache
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Digital Tasbeeh counter.csproj.CoreCompileInputs.cache
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Digital .7ABCE4EC.Up2Date
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Simple Islamic Project.exe
+D:\My Projects\Digital Tasbeeh Counter\Digital Tasbeeh Counter\obj\Debug\Simple Islamic Project.pdb
